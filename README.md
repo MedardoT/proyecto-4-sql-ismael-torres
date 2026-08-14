@@ -31,5 +31,19 @@ Este repositorio contiene la resolución práctica de consultas SQL sobre la bas
 ## 🚀 Cómo Ejecutar el Proyecto
 
 1. Clona este repositorio:
-   ```bash
-   git clone [https://github.com/MedardoT/proyecto-4-sql-ismael-torres.git](https://github.com/MedardoT/proyecto-4-sql-ismael-torres.git)
+```bash
+git clone https://github.com/MedardoT/proyecto-4-sql-ismael-torres.git
+```
+
+2. Conéctate a PostgreSQL en tu terminal:
+```bash
+psql -U postgres -d demo
+```
+
+3. Ejecuta el script con todas las consultas:
+```sql
+\i IntroBBDD.sql
+```
+
+---
+**Autor:** Ismael Torres
